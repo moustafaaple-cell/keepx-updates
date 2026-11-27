@@ -1,6 +1,6 @@
 {
- "version": "1.3.2",
- "sha256": "5b450956fa45df8149500da604d4a98a5fb6190d2ca4866a74b6e50d1598ff82",
- "notes": "تقرير شركات التوصيل (مبيعات وعمولات) ضمن التقارير المالية",
+ "version": "1.3.3",
+ "sha256": "b6ab9c1ac2a3a780ca79a3d1688381486c7b7369b3245f8629955f5eca555efa",
+ "notes": "مصروفات يومية الفروع: خصم تلقائي من الخزنة، بدون خانات مبيعات، تعديل وإلغاء للمدير مع سبب",
  "url": "https://raw.githubusercontent.com/moustafaaple-cell/keepx-updates/main/app.zip"
 }
