@@ -1,6 +1,6 @@
 {
- "version": "1.0.0",
- "sha256": "0e431f366e7ac360455c95a7d5d0c7d83b36ed398f0bd53f3e2dd1ef9098b660",
- "notes": "النسخة الأولى",
+ "version": "1.1.0",
+ "sha256": "35718969334731aa10252024792fdfce8c4a59d64eb64d7a94dde738ced34e8f",
+ "notes": "دعم الفروع: خلية خالد (القرين/الضجيج/الجهرا) + المخزن المركزي، التقرير اليومي للفرع، تحويلات المخزن، قوائم مالية لكل فرع ومجمّعة، مرتبات وموظفين لكل فرع",
  "url": "https://raw.githubusercontent.com/moustafaaple-cell/keepx-updates/main/app.zip"
 }
