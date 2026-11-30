@@ -1,6 +1,6 @@
 {
- "version": "1.4.0",
- "sha256": "02132d8fdff8e293011b85faa21016421bfe70f3c5986328e601a43054b7f58f",
- "notes": "رفع شيت المرتبات الشهري، أكواد الموظفين E-005، إعادة ترتيب القائمة (الرئيسية/الفروع/شركات التوصيل/المخزن/الموارد البشرية)، تقارير شركات التوصيل",
+ "version": "1.4.1",
+ "sha256": "4dc852acf30cc0934253441442b7223f7cfcf0aed29d1f4d84ffeddb9adf40d2",
+ "notes": "إصلاح طباعة كشف المرتبات (كانت تطلع صفحة فاضية)",
  "url": "https://raw.githubusercontent.com/moustafaaple-cell/keepx-updates/main/app.zip"
 }
