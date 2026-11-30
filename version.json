@@ -1,6 +1,6 @@
 {
- "version": "1.4.1",
- "sha256": "4dc852acf30cc0934253441442b7223f7cfcf0aed29d1f4d84ffeddb9adf40d2",
- "notes": "إصلاح طباعة كشف المرتبات (كانت تطلع صفحة فاضية)",
+ "version": "1.4.2",
+ "sha256": "1715ecd4f18efa856e117bab7a841b5d7854151a2b3b513007d4b8d5bdf2abdd",
+ "notes": "تبسيط كشف المرتبات (إخفاء المكافآت والتأخير والتأمينات والبدلات والسلف والضرائب) وفصل طباعة الكشف عن القسائم",
  "url": "https://raw.githubusercontent.com/moustafaaple-cell/keepx-updates/main/app.zip"
 }
